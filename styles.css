@@ -1,0 +1,73 @@
+.main {
+    margin: 50px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url("https://img.freepik.com/free-vector/abstract-shiny-lines-white-gray-minimal-background-design_84443-2787.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 6px;
+    border: 2px solid black;
+    margin: 20px 0px 0px 15px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #90e0ef;
+    color: #3a0ca3;
+    border: 3px ridge black;
+    transition: background-color 0.3s ease-in-out;
+    box-shadow: 6px 6px 10px 2px lightskyblue;
+}
+
+.card:hover {
+  background-color: #ade8f4;
+} 
+
+.text-card {
+    font-size: smaller;
+    margin: 2px 0px 0px 35px;
+    text-align: left;
+    border-left: 4px solid #03045e;
+    height: 160px;
+    padding-left: 20px;
+}  
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.zoom {
+  transition: transform .2s; /* Animation */
+}
+
+.zoom:hover {
+  transform: scale(1.2); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- animations     🤯🤯🤯
+*/
+
